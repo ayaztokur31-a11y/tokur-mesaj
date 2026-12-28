@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08152e">
+  <title>TOKUR CHAT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>TOKUR <span>CHAT</span></h1>
+    <p>Güvenli ve kolay iletişim</p>
+  </header>
+
+  <main>
+    <section id="login" class="panel">
+      <h2>Hoş geldin!</h2>
+      <p>Devam etmek için e-posta adresini yaz.</p>
+      <input id="myEmail" type="email"
+        placeholder="E-posta adresin">
+      <button onclick="login()">Giriş yap</button>
+    </section>
+
+    <section id="app" class="hidden">
+
+      <div class="panel">
+        <h3>Hesabım</h3>
+        <p id="account"></p>
+        <button class="secondary" onclick="logout()">Çıkış yap</button>
+      </div>
+
+      <div class="panel">
+        <h3>Kişi ekle</h3>
+        <input id="contactName" placeholder="İsim soyisim">
+        <input id="contactEmail" type="email"
+          placeholder="E-posta adresi">
+        <button onclick="addContact()">+ Kişi ekle</button>
+      </div>
+
+      <div class="panel">
+        <h3>Rehberim</h3>
+        <div id="contacts"></div>
+      </div>
+
+      <div class="panel" id="chatPanel">
+        <h3 id="chatTitle">Mesajlar</h3>
+
+        <textarea id="message"
+          placeholder="Mesajını buraya yaz..."></textarea>
+
+        <label class="fileLabel">
+          <span>📷 Fotoğraf veya video seç</span>
+          <input id="media" type="file"
+            accept="image/*,video/*" hidden>
+        </label>
+
+        <p id="fileName">Henüz dosya seçilmedi.</p>
+
+        <button onclick="sendMessage()">Gönder ✉️</button>
+
+        <p class="notice">
+          Gönderme işlemi telefonunun paylaşım
+          ekranını veya e-posta uygulamasını kullanır.
+        </p>
+      </div>
+
+    </section>
+  </main>
+
+  <footer>
+    TOKUR CHAT © 2026
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
