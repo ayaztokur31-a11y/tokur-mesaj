@@ -1,0 +1,125 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #08152e;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  text-align: center;
+  padding: 25px 10px;
+  background: #10264c;
+  border-bottom: 2px solid #168cff;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 29px;
+  letter-spacing: 2px;
+}
+
+header h1 span {
+  color: #20a5ff;
+}
+
+header p {
+  color: #b8d7ff;
+}
+
+main {
+  width: 92%;
+  max-width: 550px;
+  margin: 22px auto;
+}
+
+.panel {
+  background: #10264c;
+  border: 1px solid #244a7e;
+  border-radius: 15px;
+  padding: 18px;
+  margin-bottom: 18px;
+}
+
+h2, h3 {
+  color: #42b5ff;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 13px;
+  margin: 8px 0;
+  border: 1px solid #315b91;
+  border-radius: 9px;
+  background: #07152d;
+  color: white;
+  font-size: 16px;
+}
+
+textarea {
+  min-height: 130px;
+  resize: vertical;
+}
+
+button {
+  width: 100%;
+  padding: 13px;
+  margin-top: 10px;
+  background: #168cff;
+  border: none;
+  border-radius: 9px;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:active {
+  opacity: 0.8;
+}
+
+.secondary {
+  background: #263e62;
+}
+
+.fileLabel {
+  display: block;
+  padding: 14px;
+  margin-top: 12px;
+  background: #173b6a;
+  border-radius: 9px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.contact {
+  background: #0a1b37;
+  border-radius: 9px;
+  padding: 12px;
+  margin: 8px 0;
+  overflow-wrap: anywhere;
+}
+
+.contact button {
+  background: #244e7d;
+}
+
+.notice {
+  color: #b9cee9;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.hidden {
+  display: none;
+}
+
+footer {
+  text-align: center;
+  color: #7896bb;
+  padding: 20px;
+}
